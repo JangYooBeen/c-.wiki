@@ -8,3 +8,4 @@
 [ex250407](https://github.com/JangYooBeen/c-/wiki/ex250407)<br>
 [ex250414](https://github.com/JangYooBeen/c-/wiki/ex250414)<br>
 [ex250421](https://github.com/JangYooBeen/c-/wiki/ex250421)<br>
+[ex250512](https://github.com/JangYooBeen/c-/wiki/ex250512)<br>
