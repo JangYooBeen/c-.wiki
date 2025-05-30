@@ -10,4 +10,4 @@
 [ex250421](https://github.com/JangYooBeen/c-/wiki/ex250421)<br>
 [ex250512](https://github.com/JangYooBeen/c-/wiki/ex250512)<br>
 [ex250519](https://github.com/JangYooBeen/c-/wiki/ex250519)<br>
-[250526](https://github.com/JangYooBeen/c-/wiki/ex250526)<bt>
+[ex250526](https://github.com/JangYooBeen/c-/wiki/ex250526)<bt>
